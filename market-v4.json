@@ -1,0 +1,257 @@
+{
+  "schema": 4,
+  "revision": 3,
+  "templates": [
+    {
+      "id": "minute-clock",
+      "revision": 3,
+      "capability": "clock_face",
+      "title": "时分",
+      "subtitle": "",
+      "sizes": [
+        "2x1"
+      ],
+      "style": {
+        "icon": "clock",
+        "background": "#181C24",
+        "foreground": "#F8FAFC",
+        "accent": "#ABB9CF",
+        "layout": "stacked",
+        "font": "large",
+        "showTitle": false,
+        "showIcon": false,
+        "showSubtitle": false
+      },
+      "layoutTree": {
+        "kind": "module",
+        "weight": 1,
+        "module": "builtin"
+      },
+      "categories": [
+        "time"
+      ]
+    },
+    {
+      "id": "clock",
+      "revision": 3,
+      "capability": "clock",
+      "title": "极简时钟",
+      "subtitle": "本地时钟",
+      "sizes": [
+        "2x1"
+      ],
+      "style": {
+        "layout": "classic",
+        "textScale": 100,
+        "spacing": 100,
+        "accent": "original"
+      },
+      "layoutTree": {
+        "kind": "module",
+        "weight": 1,
+        "module": "builtin"
+      },
+      "categories": [
+        "time"
+      ]
+    },
+    {
+      "id": "weather",
+      "revision": 3,
+      "capability": "weather",
+      "title": "天气",
+      "subtitle": "实时天气",
+      "sizes": [
+        "2x1"
+      ],
+      "style": {
+        "layout": "classic",
+        "textScale": 100,
+        "spacing": 100,
+        "accent": "original"
+      },
+      "layoutTree": {
+        "kind": "module",
+        "weight": 1,
+        "module": "builtin"
+      },
+      "categories": [
+        "weather"
+      ]
+    },
+    {
+      "id": "combined",
+      "revision": 3,
+      "capability": "combined",
+      "title": "时钟与天气",
+      "subtitle": "组合组件",
+      "sizes": [
+        "2x2"
+      ],
+      "style": {
+        "layout": "classic",
+        "textScale": 100,
+        "spacing": 100,
+        "accent": "original"
+      },
+      "layoutTree": {
+        "kind": "module",
+        "weight": 1,
+        "module": "builtin"
+      },
+      "categories": [
+        "weather",
+        "time"
+      ]
+    },
+    {
+      "id": "navigation",
+      "revision": 3,
+      "capability": "navigation",
+      "title": "常去地点",
+      "subtitle": "导航",
+      "sizes": [
+        "2x1",
+        "2x2",
+        "4x1",
+        "4x2"
+      ],
+      "style": {
+        "layout": "classic",
+        "textScale": 100,
+        "spacing": 100,
+        "accent": "original"
+      },
+      "layoutTree": {
+        "kind": "module",
+        "weight": 1,
+        "module": "builtin"
+      },
+      "categories": [
+        "outdoor"
+      ]
+    },
+    {
+      "id": "reading-progress",
+      "revision": 3,
+      "capability": "reading-progress",
+      "title": "书架与进度",
+      "subtitle": "最近阅读",
+      "sizes": [
+        "2x1"
+      ],
+      "style": {
+        "layout": "classic",
+        "textScale": 100,
+        "spacing": 100,
+        "accent": "original",
+        "mediaWidthPercent": 26
+      },
+      "layoutTree": {
+        "kind": "row",
+        "weight": 1,
+        "children": [
+          {
+            "kind": "media",
+            "weight": 13,
+            "field": "reading.cover",
+            "scale": "crop"
+          },
+          {
+            "kind": "column",
+            "weight": 37,
+            "padding": [
+              8,
+              7,
+              9,
+              7
+            ],
+            "children": [
+              {
+                "kind": "text",
+                "weight": 23,
+                "field": "reading.title",
+                "size": 19,
+                "font": "medium",
+                "align": "start",
+                "color": "#F5F4E9"
+              },
+              {
+                "kind": "text",
+                "weight": 20,
+                "field": "reading.chapter",
+                "size": 14,
+                "font": "normal",
+                "align": "start",
+                "color": "#D9EBDD"
+              },
+              {
+                "kind": "row",
+                "weight": 20,
+                "children": [
+                  {
+                    "kind": "text",
+                    "weight": 2,
+                    "field": "reading.progress",
+                    "size": 16,
+                    "font": "normal",
+                    "align": "bottom_start",
+                    "color": "#E8C889"
+                  },
+                  {
+                    "kind": "text",
+                    "weight": 1,
+                    "field": "reading.updated",
+                    "size": 10,
+                    "font": "normal",
+                    "align": "bottom_end",
+                    "color": "#BDD7C7"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "categories": [
+        "productivity"
+      ]
+    },
+    {
+      "id": "reading-statistics",
+      "revision": 3,
+      "capability": "reading-statistics",
+      "title": "阅读统计",
+      "subtitle": "原有阅读统计",
+      "sizes": [
+        "2x2"
+      ],
+      "style": {
+        "layout": "classic",
+        "font": "classic",
+        "backgroundStart": "#173B35",
+        "backgroundEnd": "#28574A",
+        "header": "#E9F5E8",
+        "todayLabel": "#BCDACC",
+        "today": "#F5F4E9",
+        "periodLabel": "#BDD8C8",
+        "periodValue": "#FFFFFF",
+        "done": "#F2DBA8",
+        "preference": "#E4EEE5",
+        "status": "#BDD7C7",
+        "chartValue": "#BEDCCB",
+        "chartBar": "#84BD9C",
+        "chartEmpty": "#436D62",
+        "chartLabel": "#C7E1D0"
+      },
+      "layoutTree": {
+        "kind": "module",
+        "weight": 1,
+        "module": "builtin"
+      },
+      "categories": [
+        "productivity"
+      ]
+    }
+  ]
+}
