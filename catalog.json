@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "revision": 2,
+  "revision": 3,
   "templates": [
     {
       "id": "aurora-clock",
@@ -63,6 +63,22 @@
       "background": "#F4AE61",
       "foreground": "#47220C",
       "accent": "#783006",
+      "layout": "horizontal",
+      "font": "large"
+    },
+    {
+      "id": "one-more-page",
+      "revision": 1,
+      "minEngine": 1,
+      "capability": "static_card",
+      "title": "翻开一页",
+      "subtitle": "不用读很多，先读一页。",
+      "icon": "book",
+      "columns": 4,
+      "rows": 2,
+      "background": "#2C2359",
+      "foreground": "#FFF3DA",
+      "accent": "#E3BB89",
       "layout": "horizontal",
       "font": "large"
     }
