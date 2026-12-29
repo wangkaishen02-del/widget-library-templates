@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "revision": 6,
+  "templates": [
+    {
+      "id": "clock",
+      "layout": "classic",
+      "textScale": 100,
+      "spacing": 100,
+      "accent": "original"
+    },
+    {
+      "id": "weather",
+      "layout": "classic",
+      "textScale": 100,
+      "spacing": 100,
+      "accent": "original"
+    },
+    {
+      "id": "combined",
+      "layout": "classic",
+      "textScale": 100,
+      "spacing": 100,
+      "accent": "original"
+    },
+    {
+      "id": "navigation",
+      "layout": "classic",
+      "textScale": 100,
+      "spacing": 100,
+      "accent": "original"
+    },
+    {
+      "id": "reading-progress",
+      "layout": "classic",
+      "textScale": 100,
+      "spacing": 100,
+      "accent": "original"
+    }
+  ]
+}
