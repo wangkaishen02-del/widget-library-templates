@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "revision": 5,
+  "id": "reading-statistics",
+  "minEngine": 1,
+  "layout": "classic",
+  "font": "classic",
+  "backgroundStart": "#173B35",
+  "backgroundEnd": "#28574A",
+  "header": "#E9F5E8",
+  "todayLabel": "#BCDACC",
+  "today": "#F5F4E9",
+  "periodLabel": "#BDD8C8",
+  "periodValue": "#FFFFFF",
+  "done": "#F2DBA8",
+  "preference": "#E4EEE5",
+  "status": "#BDD7C7",
+  "chartValue": "#BEDCCB",
+  "chartBar": "#84BD9C",
+  "chartEmpty": "#436D62",
+  "chartLabel": "#C7E1D0"
+}
