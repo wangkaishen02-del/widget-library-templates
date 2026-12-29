@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "revision": 1,
+  "revision": 2,
   "templates": [
     {
       "id": "aurora-clock",
-      "revision": 1,
+      "revision": 2,
       "minEngine": 1,
       "capability": "clock_face",
       "title": "极光时钟",
@@ -12,9 +12,9 @@
       "icon": "moon",
       "columns": 2,
       "rows": 1,
-      "background": "#172F55",
+      "background": "#164D49",
       "foreground": "#FFFFFF",
-      "accent": "#90DFF1",
+      "accent": "#9AF0DB",
       "layout": "stacked",
       "font": "large"
     },
@@ -48,6 +48,22 @@
       "foreground": "#352417",
       "accent": "#704A10",
       "layout": "stacked",
+      "font": "large"
+    },
+    {
+      "id": "sunset-clock",
+      "revision": 1,
+      "minEngine": 1,
+      "capability": "clock_face",
+      "title": "落日时钟",
+      "subtitle": "时光缓缓流过",
+      "icon": "sun",
+      "columns": 4,
+      "rows": 1,
+      "background": "#F4AE61",
+      "foreground": "#47220C",
+      "accent": "#783006",
+      "layout": "horizontal",
       "font": "large"
     }
   ]
