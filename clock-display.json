@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "revision": 1,
+  "templates": [
+    {
+      "id": "minute-clock",
+      "templateRevision": 1,
+      "showTitle": false,
+      "showIcon": false,
+      "showSubtitle": false
+    }
+  ]
+}
