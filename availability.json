@@ -1,34 +1,5 @@
 {
   "schema": 1,
-  "revision": 1,
-  "templates": [
-    {
-      "kind": "legacy",
-      "id": "minute-clock"
-    },
-    {
-      "kind": "native",
-      "id": "clock"
-    },
-    {
-      "kind": "native",
-      "id": "weather"
-    },
-    {
-      "kind": "native",
-      "id": "combined"
-    },
-    {
-      "kind": "native",
-      "id": "navigation"
-    },
-    {
-      "kind": "native",
-      "id": "reading-progress"
-    },
-    {
-      "kind": "native",
-      "id": "reading-statistics"
-    }
-  ]
+  "revision": 2,
+  "templates": []
 }
