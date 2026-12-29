@@ -1,5 +1,22 @@
 {
   "schema": 1,
-  "revision": 6,
-  "templates": []
+  "revision": 7,
+  "templates": [
+    {
+      "id": "minute-clock",
+      "revision": 1,
+      "minEngine": 1,
+      "capability": "clock_face",
+      "title": "时分",
+      "subtitle": "",
+      "icon": "clock",
+      "columns": 2,
+      "rows": 1,
+      "background": "#181C24",
+      "foreground": "#F8FAFC",
+      "accent": "#ABB9CF",
+      "layout": "stacked",
+      "font": "large"
+    }
+  ]
 }
